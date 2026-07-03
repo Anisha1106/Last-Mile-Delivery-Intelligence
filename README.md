@@ -246,16 +246,5 @@ EDA performed in `Python/eda.ipynb` covering:
 
 ---
 
-## ⚠️ Disclaimer
-
-This project uses a **synthetically generated dataset** for educational and portfolio purposes. It does not represent real company data.
-
----
-
 ## 👤 Author
-
-**[Your Name]**
-📧 [your-email@example.com]
-🔗 [LinkedIn](#) | [GitHub](#) | [Live App](https://last-mile-delivery-analytics.streamlit.app/)
-
----
+Rachit Bajpai
