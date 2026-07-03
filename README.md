@@ -1,6 +1,10 @@
-#  Last-Mile Delivery Analytics & Delay Root Cause Analysis
+# 📦 Last-Mile Delivery Analytics & Delay Root Cause Analysis
 
-> An end-to-end **e-commerce delivery analytics** project analyzing 5,200 delivery records across 15 Indian cities to uncover delay patterns, SLA breaches, vendor performance, and root causes — built using **Python**, **SQL**, **Excel**, and **Power BI**.
+> An end-to-end **e-commerce delivery analytics** project analyzing 5,200 delivery records across 15 Indian cities to uncover delay patterns, SLA breaches, vendor performance, and root causes — built using **Python**, **SQL**, **Excel**, **Power BI**, and an **AI-powered Streamlit app**.
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-red?logo=streamlit)](https://last-mile-delivery-analytics.streamlit.app/)
+
+🔗 **Live App:** [last-mile-delivery-analytics.streamlit.app](https://last-mile-delivery-analytics.streamlit.app/)
 
 ---
 
@@ -8,6 +12,7 @@
 
 - [Project Overview](#project-overview)
 - [Tech Stack](#tech-stack)
+- [AI-Powered Streamlit App](#-ai-powered-streamlit-app)
 - [Project Structure](#project-structure)
 - [Dataset Overview](#dataset-overview)
 - [Python — EDA](#python--exploratory-data-analysis)
@@ -21,23 +26,23 @@
 
 ---
 
-##  Project Overview
+## 📊 Project Overview
 
 The project focuses on analysing:
 
--  Delivery delay trends & SLA breach patterns
--  City & zone-wise operational performance
--  Warehouse efficiency & throughput analysis
--  Delivery agent productivity & outlier detection
--  Root cause analysis of delivery failures
--  Seasonal impact — Festive (Oct–Nov) & Monsoon (Jun–Sep) seasons
--  COD vs Prepaid payment mode impact on delays
+- 🚚 Delivery delay trends & SLA breach patterns
+- 🏙️ City & zone-wise operational performance
+- 🏭 Warehouse efficiency & throughput analysis
+- 👤 Delivery agent productivity & outlier detection
+- 🔍 Root cause analysis of delivery failures
+- 🌧️ Seasonal impact — Festive (Oct–Nov) & Monsoon (Jun–Sep) seasons
+- 💳 COD vs Prepaid payment mode impact on delays
 
-The dashboard helps track operational KPIs and provides actionable business insights for improving last-mile delivery efficiency.
+The dashboard helps track operational KPIs and provides actionable business insights for improving last-mile delivery efficiency. On top of the static dashboards, an **AI-powered Streamlit app** lets users explore the data and get instant, natural-language insights.
 
 ---
 
-##  Tech Stack
+## 🛠️ Tech Stack
 
 | Tool | Purpose |
 |---|---|
@@ -46,11 +51,27 @@ The dashboard helps track operational KPIs and provides actionable business insi
 | **SQL** | Data extraction & business analysis |
 | **Excel** | Data cleaning & preprocessing |
 | **Power BI** | Interactive dashboards & visualisation |
+| **Streamlit + AI** | Interactive AI-powered web app for insights |
 | **Git & GitHub** | Version control |
 
 ---
 
-##  Project Structure
+## 🤖 AI-Powered Streamlit App
+
+To make the analysis more accessible beyond static dashboards, this project also includes a **Streamlit web app enhanced with AI**, deployed live at:
+
+👉 **[last-mile-delivery-analytics.streamlit.app](https://last-mile-delivery-analytics.streamlit.app/)**
+
+**What it does:**
+- Lets users interactively explore delivery delays, SLA breaches, and root causes without needing Power BI or Excel installed
+- Uses AI to generate quick, natural-language summaries and insights from the underlying dataset
+- Makes the project demo-able in a browser — no setup required for recruiters/reviewers to try it out
+
+> ℹ️ *Update this section with the exact AI feature(s) you built — e.g. an LLM-based Q&A chatbot on the dataset, auto-generated insight summaries, or a delay-prediction model — so it accurately reflects what the app does.*
+
+---
+
+## 📁 Project Structure
 
 ```
 Last_Mile_Delivery_Analytics/
@@ -76,6 +97,9 @@ Last_Mile_Delivery_Analytics/
 │   ├── seasonal_analysis.sql.txt               # Festive & monsoon analysis
 │   └── vendor_analysis.sql.txt                 # Vendor performance queries
 │
+├── Streamlit_App/
+│   └── app.py                                  # AI-powered Streamlit application
+│
 └── Screenshots/
     ├── Power bi/                               # Power BI dashboard screenshots
     ├── Python/                                 # EDA output screenshots
@@ -84,7 +108,7 @@ Last_Mile_Delivery_Analytics/
 
 ---
 
-##  Dataset Overview
+## 📄 Dataset Overview
 
 | Metric | Value |
 |---|---|
@@ -99,7 +123,7 @@ Last_Mile_Delivery_Analytics/
 | **SLA Breached** | **1,459 (28.1%)** |
 | Avg Delay (when delayed) | 3.9 days |
 
-###  Key Columns
+### Key Columns
 
 | Column | Description |
 |---|---|
@@ -122,7 +146,7 @@ Last_Mile_Delivery_Analytics/
 
 ---
 
-##  Python — Exploratory Data Analysis
+## 🐍 Python — Exploratory Data Analysis
 
 EDA performed in `Python/eda.ipynb` covering:
 
@@ -136,23 +160,19 @@ EDA performed in `Python/eda.ipynb` covering:
 
 | Dataset Preview | Missing Values | Dataset Shape |
 |---|---|---|
-| ![Dataset Preview](./Last_Mile_Delivery_Analytics/Screenshots/Python/01_dataset_preview.png) |
-![ Missing Values](./Last_Mile_Delivery_Analytics/Screenshots/Python/02_missing_values.png) |
-![Dataset Shape ](./Last_Mile_Delivery_Analytics/Screenshots/Python/03_dataset_shape.png) |
+| ![Dataset Preview](./Last_Mile_Delivery_Analytics/Screenshots/Python/01_dataset_preview.png) | ![Missing Values](./Last_Mile_Delivery_Analytics/Screenshots/Python/02_missing_values.png) | ![Dataset Shape](./Last_Mile_Delivery_Analytics/Screenshots/Python/03_dataset_shape.png) |
 
 | Columns List | City Orders Table | Vendor Orders Table |
 |---|---|---|
-| ![Columns List ](./Last_Mile_Delivery_Analytics/Screenshots/Python/04_columns_list.png) |
-![City Orders Table](./Last_Mile_Delivery_Analytics/Screenshots/Python/05_city_orders_table.png) |
-![Vendor Orders Table](./Last_Mile_Delivery_Analytics/Screenshots/Python/06_vendor_orders_table.png) |
+| ![Columns List](./Last_Mile_Delivery_Analytics/Screenshots/Python/04_columns_list.png) | ![City Orders Table](./Last_Mile_Delivery_Analytics/Screenshots/Python/05_city_orders_table.png) | ![Vendor Orders Table](./Last_Mile_Delivery_Analytics/Screenshots/Python/06_vendor_orders_table.png) |
 
 | Delay Reasons Table |
-|---|---|---|
-| ![ Delay Reasons Table](./Last_Mile_Delivery_Analytics/Screenshots/Python/07_delay_reasons_table.png) |
+|---|
+| ![Delay Reasons Table](./Last_Mile_Delivery_Analytics/Screenshots/Python/07_delay_reasons_table.png) |
 
 ---
 
-## SQL Analysis Performed
+## 🗃️ SQL Analysis Performed
 
 10 business questions answered using SQL:
 
@@ -173,15 +193,11 @@ EDA performed in `Python/eda.ipynb` covering:
 
 | KPI Summary | City-wise Orders | City Avg Delay |
 |---|---|---|
-| ![KPI Summary ](./Last_Mile_Delivery_Analytics/Screenshots/SQL/01_kpi_summary.png) |
-![City-wise Orders](./Last_Mile_Delivery_Analytics/Screenshots/SQL/02_city_wise_orders.png) |
-![ City Avg Delay](./Last_Mile_Delivery_Analytics/Screenshots/SQL/03_city_avg_delay.png) |
+| ![KPI Summary](./Last_Mile_Delivery_Analytics/Screenshots/SQL/01_kpi_summary.png) | ![City-wise Orders](./Last_Mile_Delivery_Analytics/Screenshots/SQL/02_city_wise_orders.png) | ![City Avg Delay](./Last_Mile_Delivery_Analytics/Screenshots/SQL/03_city_avg_delay.png) |
 
 | Vendor Performance | Delay Root Causes | Revenue by Category |
 |---|---|---|
-| ![Vendor Performance](./Last_Mile_Delivery_Analytics/Screenshots/SQL/04_vendor_performance.png) |
-![Delay Root Causes](./Last_Mile_Delivery_Analytics/Screenshots/SQL/05_delay_root_causes.png) |
-![Revenue by Category](./Last_Mile_Delivery_Analytics/Screenshots/SQL/06_revenue_by_category.png) |
+| ![Vendor Performance](./Last_Mile_Delivery_Analytics/Screenshots/SQL/04_vendor_performance.png) | ![Delay Root Causes](./Last_Mile_Delivery_Analytics/Screenshots/SQL/05_delay_root_causes.png) | ![Revenue by Category](./Last_Mile_Delivery_Analytics/Screenshots/SQL/06_revenue_by_category.png) |
 
 ---
 
@@ -204,7 +220,7 @@ EDA performed in `Python/eda.ipynb` covering:
 
 ---
 
-##  Key Business Insights
+## 💡 Key Business Insights
 
 - **43% of orders** were delayed — highest delays found in specific cities and during festive season (Oct–Nov)
 - **SLA breach rate of 28.1%** with an average delay of 3.9 days for delayed orders
@@ -222,9 +238,24 @@ EDA performed in `Python/eda.ipynb` covering:
 - Window Functions, CTEs, Aggregations
 - Power BI Dashboarding & DAX
 - Excel Data Cleaning & Preprocessing
+- AI-Powered App Development (Streamlit)
 - Root Cause & Delay Analysis
 - Business KPI Monitoring & Reporting
 - Operational & Supply Chain Analytics
 - Git & GitHub Version Control
+
+---
+
+## ⚠️ Disclaimer
+
+This project uses a **synthetically generated dataset** for educational and portfolio purposes. It does not represent real company data.
+
+---
+
+## 👤 Author
+
+**[Your Name]**
+📧 [your-email@example.com]
+🔗 [LinkedIn](#) | [GitHub](#) | [Live App](https://last-mile-delivery-analytics.streamlit.app/)
 
 ---
