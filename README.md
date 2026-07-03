@@ -1,4 +1,4 @@
-# Last-Mile Delivery Analytics & Delay Root Cause Analysis
+# 📦 Last-Mile Delivery Analytics & Delay Root Cause Analysis
 
 > An end-to-end **e-commerce delivery analytics** project analyzing 5,200 delivery records across 15 Indian cities to uncover delay patterns, SLA breaches, vendor performance, and root causes — built using **Python**, **SQL**, **Excel**, **Power BI**, and an **AI-powered Streamlit app**.
 
@@ -51,23 +51,24 @@ The dashboard helps track operational KPIs and provides actionable business insi
 | **SQL** | Data extraction & business analysis |
 | **Excel** | Data cleaning & preprocessing |
 | **Power BI** | Interactive dashboards & visualisation |
-| **Streamlit + AI** | Interactive AI-powered web app for insights |
+| **Streamlit** | Interactive web app for viewing the dashboard/insights |
+| **AI Tools** | Assisted with code, analysis & documentation |
 | **Git & GitHub** | Version control |
 
 ---
 
-## 🤖 AI-Powered Streamlit App
+## 🤖 Streamlit App & AI Assistance
 
-To make the analysis more accessible beyond static dashboards, this project also includes a **Streamlit web app enhanced with AI**, deployed live at:
+To make the analysis more accessible beyond static dashboards, this project also includes a **Streamlit web app**, deployed live at:
 
 👉 **[last-mile-delivery-analytics.streamlit.app](https://last-mile-delivery-analytics.streamlit.app/)**
 
 **What it does:**
 - Lets users interactively explore delivery delays, SLA breaches, and root causes without needing Power BI or Excel installed
-- Uses AI to generate quick, natural-language summaries and insights from the underlying dataset
 - Makes the project demo-able in a browser — no setup required for recruiters/reviewers to try it out
 
-This project also includes an **AI-integrated Streamlit app** that provides interactive, AI-assisted insights on delivery delays and root causes — accessible directly in the browser without any setup.
+**AI Assistance:**
+This project was built with the help of **AI tools**, used to assist with code writing, analysis, and documentation throughout the project (Python EDA, SQL queries, and this README).
 
 ---
 
@@ -246,5 +247,16 @@ EDA performed in `Python/eda.ipynb` covering:
 
 ---
 
+## ⚠️ Disclaimer
+
+This project uses a **synthetically generated dataset** for educational and portfolio purposes. It does not represent real company data.
+
+---
+
 ## 👤 Author
-Rachit Bajpai
+
+**[Your Name]**
+📧 [your-email@example.com]
+🔗 [LinkedIn](#) | [GitHub](#) | [Live App](https://last-mile-delivery-analytics.streamlit.app/)
+
+---
