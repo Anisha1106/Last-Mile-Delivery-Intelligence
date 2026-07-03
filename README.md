@@ -1,4 +1,4 @@
-# 📦 Last-Mile Delivery Analytics & Delay Root Cause Analysis
+# Last-Mile Delivery Analytics & Delay Root Cause Analysis
 
 > An end-to-end **e-commerce delivery analytics** project analyzing 5,200 delivery records across 15 Indian cities to uncover delay patterns, SLA breaches, vendor performance, and root causes — built using **Python**, **SQL**, **Excel**, **Power BI**, and an **AI-powered Streamlit app**.
 
@@ -67,7 +67,7 @@ To make the analysis more accessible beyond static dashboards, this project also
 - Uses AI to generate quick, natural-language summaries and insights from the underlying dataset
 - Makes the project demo-able in a browser — no setup required for recruiters/reviewers to try it out
 
-> ℹ️ *Update this section with the exact AI feature(s) you built — e.g. an LLM-based Q&A chatbot on the dataset, auto-generated insight summaries, or a delay-prediction model — so it accurately reflects what the app does.*
+This project also includes an **AI-integrated Streamlit app** that provides interactive, AI-assisted insights on delivery delays and root causes — accessible directly in the browser without any setup.
 
 ---
 
